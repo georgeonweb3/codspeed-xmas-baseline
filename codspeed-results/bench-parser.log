@@ -1,0 +1,88 @@
+    Finished `bench` profile [optimized + debuginfo] target(s) in 0.20s
+     Running benches/parser.rs (target/release/build/benchmark/cc0a6ba31f6fcf23/out/parser-cc0a6ba31f6fcf23)
+Gnuplot not found, using plotters backend
+Benchmarking angular/parser/new/x86_64
+Benchmarking angular/parser/new/x86_64: Warming up for 1.0000 s
+Benchmarking angular/parser/new/x86_64: Collecting 20 samples in estimated 5.0994 s (4410 iterations)
+Benchmarking angular/parser/new/x86_64: Analyzing
+angular/parser/new/x86_64
+                        time:   [1.1462 ms 1.1507 ms 1.1549 ms]
+
+Benchmarking backbone/parser/new/x86_64
+Benchmarking backbone/parser/new/x86_64: Warming up for 1.0000 s
+Benchmarking backbone/parser/new/x86_64: Collecting 20 samples in estimated 5.0158 s (41k iterations)
+Benchmarking backbone/parser/new/x86_64: Analyzing
+backbone/parser/new/x86_64
+                        time:   [122.80 µs 123.13 µs 123.60 µs]
+Found 2 outliers among 20 measurements (10.00%)
+  1 (5.00%) high mild
+  1 (5.00%) high severe
+
+Benchmarking jquery/parser/new/x86_64
+Benchmarking jquery/parser/new/x86_64: Warming up for 1.0000 s
+Benchmarking jquery/parser/new/x86_64: Collecting 20 samples in estimated 5.0471 s (5040 iterations)
+Benchmarking jquery/parser/new/x86_64: Analyzing
+jquery/parser/new/x86_64
+                        time:   [997.92 µs 999.32 µs 1.0009 ms]
+
+Benchmarking jquery.mobile/parser/new/x86_64
+Benchmarking jquery.mobile/parser/new/x86_64: Warming up for 1.0000 s
+Benchmarking jquery.mobile/parser/new/x86_64: Collecting 20 samples in estimated 5.2119 s (3570 iterations)
+Benchmarking jquery.mobile/parser/new/x86_64: Analyzing
+jquery.mobile/parser/new/x86_64
+                        time:   [1.4569 ms 1.4589 ms 1.4611 ms]
+
+Benchmarking mootools/parser/new/x86_64
+Benchmarking mootools/parser/new/x86_64: Warming up for 1.0000 s
+Benchmarking mootools/parser/new/x86_64: Collecting 20 samples in estimated 5.0131 s (6720 iterations)
+Benchmarking mootools/parser/new/x86_64: Analyzing
+mootools/parser/new/x86_64
+                        time:   [746.72 µs 750.57 µs 755.84 µs]
+Found 1 outliers among 20 measurements (5.00%)
+  1 (5.00%) high severe
+
+Benchmarking underscore/parser/new/x86_64
+Benchmarking underscore/parser/new/x86_64: Warming up for 1.0000 s
+Benchmarking underscore/parser/new/x86_64: Collecting 20 samples in estimated 5.0064 s (44k iterations)
+Benchmarking underscore/parser/new/x86_64: Analyzing
+underscore/parser/new/x86_64
+                        time:   [112.81 µs 113.03 µs 113.28 µs]
+
+Benchmarking three/parser/new/x86_64
+Benchmarking three/parser/new/x86_64: Warming up for 1.0000 s
+Benchmarking three/parser/new/x86_64: Collecting 20 samples in estimated 5.0866 s (1260 iterations)
+Benchmarking three/parser/new/x86_64: Analyzing
+three/parser/new/x86_64 time:   [3.9955 ms 4.0010 ms 4.0090 ms]
+
+Benchmarking yui/parser/new/x86_64
+Benchmarking yui/parser/new/x86_64: Warming up for 1.0000 s
+Benchmarking yui/parser/new/x86_64: Collecting 20 samples in estimated 5.0642 s (7980 iterations)
+Benchmarking yui/parser/new/x86_64: Analyzing
+yui/parser/new/x86_64   time:   [632.95 µs 633.96 µs 635.02 µs]
+Found 2 outliers among 20 measurements (10.00%)
+  2 (10.00%) high mild
+
+Benchmarking typescript/parser/new/x86_64
+Benchmarking typescript/parser/new/x86_64: Warming up for 1.0000 s
+Benchmarking typescript/parser/new/x86_64: Collecting 20 samples in estimated 9.3210 s (420 iterations)
+Benchmarking typescript/parser/new/x86_64: Analyzing
+typescript/parser/new/x86_64
+                        time:   [22.038 ms 22.086 ms 22.145 ms]
+
+Benchmarking cal.com.tsx/parser/new/x86_64
+Benchmarking cal.com.tsx/parser/new/x86_64: Warming up for 1.0000 s
+Benchmarking cal.com.tsx/parser/new/x86_64: Collecting 20 samples in estimated 5.6485 s (1680 iterations)
+Benchmarking cal.com.tsx/parser/new/x86_64: Analyzing
+cal.com.tsx/parser/new/x86_64
+                        time:   [3.3580 ms 3.3634 ms 3.3687 ms]
+
+Benchmarking hono-types/parser/new/x86_64
+Benchmarking hono-types/parser/new/x86_64: Warming up for 1.0000 s
+Benchmarking hono-types/parser/new/x86_64: Collecting 20 samples in estimated 5.0192 s (22k iterations)
+Benchmarking hono-types/parser/new/x86_64: Analyzing
+hono-types/parser/new/x86_64
+                        time:   [222.67 µs 222.93 µs 223.23 µs]
+Found 3 outliers among 20 measurements (15.00%)
+  2 (10.00%) high mild
+  1 (5.00%) high severe
+

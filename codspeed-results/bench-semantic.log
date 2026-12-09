@@ -1,0 +1,22 @@
+    Finished `bench` profile [optimized + debuginfo] target(s) in 0.20s
+     Running benches/semantic.rs (target/release/build/benchmark/b16fde902b822d7a/out/semantic-b16fde902b822d7a)
+Gnuplot not found, using plotters backend
+Benchmarking semantic/typescript/semantic/legacy/x86_64
+Benchmarking semantic/typescript/semantic/legacy/x86_64: Warming up for 1.0000 s
+
+Warning: Unable to complete 20 samples in 5.0s. You may wish to increase target time to 9.6s, enable flat sampling, or reduce sample count to 10.
+Benchmarking semantic/typescript/semantic/legacy/x86_64: Collecting 20 samples in estimated 9.6286 s (210 iterations)
+Benchmarking semantic/typescript/semantic/legacy/x86_64: Analyzing
+semantic/typescript/semantic/legacy/x86_64
+                        time:   [23.456 ms 23.532 ms 23.626 ms]
+Found 2 outliers among 20 measurements (10.00%)
+  2 (10.00%) high mild
+Benchmarking semantic/cal.com.tsx/semantic/legacy/x86_64
+Benchmarking semantic/cal.com.tsx/semantic/legacy/x86_64: Warming up for 1.0000 s
+Benchmarking semantic/cal.com.tsx/semantic/legacy/x86_64: Collecting 20 samples in estimated 5.0827 s (840 iterations)
+Benchmarking semantic/cal.com.tsx/semantic/legacy/x86_64: Analyzing
+semantic/cal.com.tsx/semantic/legacy/x86_64
+                        time:   [2.5555 ms 2.5767 ms 2.6000 ms]
+Found 3 outliers among 20 measurements (15.00%)
+  3 (15.00%) high mild
+

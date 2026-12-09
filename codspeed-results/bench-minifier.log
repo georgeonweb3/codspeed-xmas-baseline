@@ -1,0 +1,38 @@
+    Finished `bench` profile [optimized + debuginfo] target(s) in 0.20s
+     Running benches/minifier.rs (target/release/build/benchmark/fa1e2eb0c4dd57af/out/minifier-fa1e2eb0c4dd57af)
+Gnuplot not found, using plotters backend
+Benchmarking underscore/minifier/minify
+Benchmarking underscore/minifier/minify: Warming up for 1.0000 s
+Benchmarking underscore/minifier/minify: Collecting 20 samples in estimated 5.0960 s (9240 iterations)
+Benchmarking underscore/minifier/minify: Analyzing
+underscore/minifier/minify
+                        time:   [385.20 µs 386.52 µs 388.60 µs]
+Found 3 outliers among 20 measurements (15.00%)
+  2 (10.00%) high mild
+  1 (5.00%) high severe
+
+Benchmarking angular/minifier/minify
+Benchmarking angular/minifier/minify: Warming up for 1.0000 s
+Benchmarking angular/minifier/minify: Collecting 20 samples in estimated 5.3737 s (1260 iterations)
+Benchmarking angular/minifier/minify: Analyzing
+angular/minifier/minify time:   [2.9463 ms 2.9527 ms 2.9579 ms]
+
+Benchmarking typescript/minifier/minify
+Benchmarking typescript/minifier/minify: Warming up for 1.0000 s
+Benchmarking typescript/minifier/minify: Collecting 20 samples in estimated 5.7079 s (60 iterations)
+Benchmarking typescript/minifier/minify: Analyzing
+typescript/minifier/minify
+                        time:   [69.711 ms 70.187 ms 70.647 ms]
+Found 1 outliers among 20 measurements (5.00%)
+  1 (5.00%) low mild
+
+Benchmarking semantic/minifier/minify
+Benchmarking semantic/minifier/minify: Warming up for 1.0000 s
+Benchmarking semantic/minifier/minify: Collecting 20 samples in estimated 5.0004 s (1.2M iterations)
+Benchmarking semantic/minifier/minify: Analyzing
+semantic/minifier/minify
+                        time:   [3.4476 µs 3.4528 µs 3.4575 µs]
+Found 3 outliers among 20 measurements (15.00%)
+  2 (10.00%) high mild
+  1 (5.00%) high severe
+

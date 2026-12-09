@@ -1,0 +1,32 @@
+    Finished `bench` profile [optimized + debuginfo] target(s) in 0.20s
+     Running benches/type_strip.rs (target/release/build/benchmark/e0f81b264aecad56/out/type_strip-e0f81b264aecad56)
+Gnuplot not found, using plotters backend
+Benchmarking astro-config/type_strip/strip
+Benchmarking astro-config/type_strip/strip: Warming up for 1.0000 s
+Benchmarking astro-config/type_strip/strip: Collecting 20 samples in estimated 5.0012 s (132k iterations)
+Benchmarking astro-config/type_strip/strip: Analyzing
+astro-config/type_strip/strip
+                        time:   [37.572 µs 37.621 µs 37.691 µs]
+Found 3 outliers among 20 measurements (15.00%)
+  1 (5.00%) high mild
+  2 (10.00%) high severe
+
+Benchmarking effect-schema-ast/type_strip/strip
+Benchmarking effect-schema-ast/type_strip/strip: Warming up for 1.0000 s
+Benchmarking effect-schema-ast/type_strip/strip: Collecting 20 samples in estimated 5.0712 s (9240 iterations)
+Benchmarking effect-schema-ast/type_strip/strip: Analyzing
+effect-schema-ast/type_strip/strip
+                        time:   [539.80 µs 540.28 µs 540.79 µs]
+Found 3 outliers among 20 measurements (15.00%)
+  1 (5.00%) high mild
+  2 (10.00%) high severe
+
+Benchmarking hono-types/type_strip/strip
+Benchmarking hono-types/type_strip/strip: Warming up for 1.0000 s
+Benchmarking hono-types/type_strip/strip: Collecting 20 samples in estimated 5.0136 s (22k iterations)
+Benchmarking hono-types/type_strip/strip: Analyzing
+hono-types/type_strip/strip
+                        time:   [226.73 µs 226.91 µs 227.21 µs]
+Found 3 outliers among 20 measurements (15.00%)
+  3 (15.00%) high severe
+

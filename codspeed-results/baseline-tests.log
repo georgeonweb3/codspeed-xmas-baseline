@@ -1,0 +1,781 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.20
+   Compiling quote v1.0.47
+   Compiling allocator-api2 v0.2.21
+   Compiling foldhash v0.2.0
+   Compiling equivalent v1.0.2
+   Compiling autocfg v1.5.0
+   Compiling nonmax v0.5.5
+   Compiling hashbrown v0.17.2
+   Compiling num-traits v0.2.19
+   Compiling oxc_index v5.0.1
+   Compiling syn v3.0.10
+   Compiling bumpalo v3.20.4
+   Compiling rustc-hash v2.1.3
+   Compiling memchr v2.8.3
+   Compiling swc_next_allocator v0.9.1 (/home/runner/work/codspeed-xmas-baseline/codspeed-xmas-baseline/swc-next/crates/swc_allocator)
+   Compiling cow-utils v0.1.3
+   Compiling unicode-id-start v1.5.0
+   Compiling bitflags v2.13.2
+   Compiling swc_next_simd v0.9.1 (/home/runner/work/codspeed-xmas-baseline/codspeed-xmas-baseline/swc-next/crates/swc_simd)
+   Compiling num-integer v0.1.46
+   Compiling indexmap v2.14.2
+   Compiling utf8parse v0.2.2
+   Compiling anstyle-parse v1.0.0
+   Compiling num-bigint v0.5.1
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling anstyle-query v1.1.5
+   Compiling anstyle v1.0.14
+   Compiling colorchoice v1.0.5
+   Compiling anstream v1.0.0
+   Compiling clap_lex v1.1.1
+   Compiling strsim v0.11.1
+   Compiling heck v0.5.0
+   Compiling clap_builder v4.6.7
+   Compiling libc v0.2.186
+   Compiling zmij_ecma v1.0.23
+   Compiling serde_core v1.0.229
+   Compiling getrandom v0.4.2
+   Compiling rustix v1.1.5
+   Compiling hashbrown v0.16.1
+   Compiling swc_next_ast_macros v0.9.1 (/home/runner/work/codspeed-xmas-baseline/codspeed-xmas-baseline/swc-next/crates/swc_ast_macros)
+   Compiling swc_next_ecma_ast v0.9.1 (/home/runner/work/codspeed-xmas-baseline/codspeed-xmas-baseline/swc-next/crates/swc_ecma_ast)
+   Compiling clap_derive v4.6.9
+   Compiling zmij v1.0.23
+   Compiling linux-raw-sys v0.12.1
+   Compiling clap v4.6.9
+   Compiling serde v1.0.229
+   Compiling cfg-if v1.0.4
+   Compiling unicode-segmentation v1.13.3
+   Compiling serde_derive v1.0.229
+   Compiling chumsky v0.14.2
+   Compiling serde_json v1.0.154
+   Compiling fastrand v2.3.0
+   Compiling once_cell v1.21.3
+   Compiling tempfile v3.27.0
+   Compiling itoa v1.0.18
+   Compiling swc_next_ecma_parser v0.9.1 (/home/runner/work/codspeed-xmas-baseline/codspeed-xmas-baseline/swc-next/crates/swc_ecma_parser)
+   Compiling aho-corasick v1.1.4
+   Compiling swc_next_ecma_semantic v0.9.1 (/home/runner/work/codspeed-xmas-baseline/codspeed-xmas-baseline/swc-next/crates/swc_ecma_semantic)
+   Compiling regex-syntax v0.8.12
+   Compiling regex-automata v0.4.19
+   Compiling bstr v1.13.0
+   Compiling same-file v1.0.6
+   Compiling log v0.4.29
+   Compiling walkdir v2.5.0
+   Compiling console v0.16.4
+   Compiling similar v2.7.0
+   Compiling escape8259 v0.5.3
+   Compiling arrayvec v0.7.8
+   Compiling swc_next_ecma_codegen v0.9.1 (/home/runner/work/codspeed-xmas-baseline/codspeed-xmas-baseline/swc-next/crates/swc_ecma_codegen)
+   Compiling globset v0.4.19
+   Compiling insta v1.49.0
+   Compiling libtest-mimic v0.8.2
+   Compiling swc_next_ecma_minifier v0.9.1 (/home/runner/work/codspeed-xmas-baseline/codspeed-xmas-baseline/swc-next/crates/swc_ecma_minifier)
+   Compiling swc_next_type_strip v0.9.1 (/home/runner/work/codspeed-xmas-baseline/codspeed-xmas-baseline/swc-next/crates/swc_type_strip)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 32.41s
+     Running unittests src/lib.rs (target/debug/build/swc_next_allocator/0efd7f0f19f58b7d/out/swc_next_allocator-0efd7f0f19f58b7d)
+
+running 76 tests
+test hash_map::tests::shared_access ... ok
+test hash_set::tests::shared_access ... ok
+test vec::arena_index_vec::tests::arena_conversions ... ok
+test vec::arena_index_vec::tests::construction_limits ... ok
+test vec::arena_index_vec::tests::drain_bounds ... ok
+test vec::arena_index_vec::tests::indexing_and_growth ... ok
+test vec::arena_index_vec::tests::mutation_and_iteration ... ok
+test vec::arena_index_vec::tests::index_limits ... ok
+test vec::arena_index_vec::tests::remaining_slices ... ok
+test vec::arena_index_vec::tests::raw_storage ... ok
+test vec::arena_index_vec::tests::zero_sized_elements ... ok
+test vec::multi_index_vec::tests::mutable_access_updates_one_field ... ok
+test vec::multi_index_vec::tests::checked_access_rejects_invalid_index - should panic ... ok
+test vec::arena_index_vec::tests::zst_length_limits ... ok
+test vec::multi_index_vec::tests::grows_and_preserves_all_fields ... ok
+test vec::raw_vec::tests::reserve_does_not_overallocate ... ok
+test vec::raw_vec::tests::with_capacity_panics_above_u32_max - should panic ... ok
+test vec::multi_index_vec::tests::reserve_rejects_capacity_beyond_index_range - should panic ... ok
+test vec::tests::drain_filter ... ok
+test vec::raw_vec::tests::try_reserve_reports_capacity_overflow_above_u32_max ... ok
+test vec::tests::drain_filter_panic ... ok
+test vec::tests::drain_filter_unwind ... ok
+test vec::tests::extend_from_slices_copy ... ok
+test vec::tests::drain_filter_references ... ok
+test vec::tests::extend_from_slice_copy ... ok
+test vec::tests::retain ... ok
+test vec::tests::push ... ok
+test vec::tests::push_within_capacity ... ok
+test vec::tests::retain_panic ... ok
+test vec::tests::retain_unwind ... ok
+test vec::tests::splice_growth ... ok
+test vec::tests::truncate ... ok
+test wtf8::tests::code_point_from_u32 ... ok
+test wtf8::tests::code_point_to_char ... ok
+test wtf8::tests::code_point_from_char ... ok
+test wtf8::tests::code_point_to_char_lossy ... ok
+test wtf8::tests::code_point_to_string ... ok
+test wtf8::tests::code_point_to_u32 ... ok
+test wtf8::tests::wtf8_as_bytes ... ok
+test wtf8::tests::wtf8_as_str ... ok
+test wtf8::tests::wtf8_ascii_byte_at ... ok
+test wtf8::tests::wtf8_code_points ... ok
+test wtf8::tests::wtf8_cow ... ok
+test wtf8::tests::wtf8_debug ... ok
+test wtf8::tests::wtf8_from_bytes_unchecked ... ok
+test wtf8::tests::wtf8_from_str ... ok
+test wtf8::tests::wtf8_len ... ok
+test wtf8::tests::wtf8_slice ... ok
+test wtf8::tests::wtf8_slice_from ... ok
+test wtf8::tests::wtf8_slice_from_not_code_point_boundary - should panic ... ok
+test wtf8::tests::wtf8_slice_not_code_point_boundary - should panic ... ok
+test wtf8::tests::wtf8_slice_to ... ok
+test wtf8::tests::wtf8_slice_to_not_code_point_boundary - should panic ... ok
+test wtf8::tests::wtf8_to_string_lossy ... ok
+test wtf8::tests::wtf8_starts_with ... ok
+test wtf8::tests::wtf8_utf16_iteration ... ok
+test wtf8::tests::wtf8_to_ill_formed_utf16 ... ok
+test wtf8::tests::wtf8buf_as_slice ... ok
+test wtf8::tests::wtf8buf_from_ill_formed_utf16 ... ok
+test wtf8::tests::wtf8buf_debug ... ok
+test wtf8::tests::wtf8buf_from_iterator ... ok
+test wtf8::tests::wtf8buf_extend ... ok
+test wtf8::tests::wtf8buf_into_string ... ok
+test wtf8::tests::wtf8buf_from_string ... ok
+test wtf8::tests::wtf8buf_from_str ... ok
+test wtf8::tests::wtf8buf_into_string_lossy ... ok
+test wtf8::tests::wtf8buf_new ... ok
+test wtf8::tests::wtf8buf_push ... ok
+test wtf8::tests::wtf8buf_push_char ... ok
+test wtf8::tests::wtf8buf_push_wtf8 ... ok
+test wtf8::tests::wtf8buf_truncate ... ok
+test wtf8::tests::wtf8buf_push_str ... ok
+test wtf8::tests::wtf8buf_truncate_fail_longer - should panic ... ok
+test wtf8::tests::wtf8buf_truncate_fail_code_point_boundary - should panic ... ok
+test wtf8::tests::wtf8buf_wtf8_from_bytes_invalid ... ok
+test wtf8::tests::wtf8buf_wtf8_from_bytes_valid ... ok
+
+test result: ok. 76 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/build/swc_next_ecma_ast/9035bd066ce98282/out/swc_next_ecma_ast-9035bd066ce98282)
+
+running 13 tests
+test ffi::ast::tests::canonical_little_endian_format ... ok
+test ast::js::tests::invalid_bigint_literals ... ok
+test ast::js::tests::bigint_literals ... ok
+test ffi::ast::tests::deserialize_little_endian_format ... ok
+test ffi::ast::tests::position_cache ... ok
+test ffi::ast::tests::position_map ... ok
+test ffi::ast::tests::packed_diagnostic_format ... ok
+test ffi::ast::tests::packed_extra_data ... ok
+test ffi::ast::tests::serialized_unicode_spans ... ok
+test node_id::sub_range::tests::node_lists ... ok
+test node_id::extra_data::tests::canonical_storage ... ok
+test strings::tests::string_lifetimes ... ok
+test visit::tests::traverse_mut_descendant_stop ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/build/swc_next_ecma_minifier/5dff9adb7677d49d/out/swc_next_ecma_minifier-5dff9adb7677d49d)
+
+running 14 tests
+test compress::effects::tests::references ... ok
+test compress::effects::tests::functions_and_classes ... ok
+test compress::effects::tests::literals ... ok
+test compress::effects::tests::primitives ... ok
+test compress::tests::source_spans ... ok
+test compress::tests::parenthesized_operands ... ok
+test compress::value::tests::binary_operators ... ok
+test compress::value::tests::string_concatenation ... ok
+test compress::value::tests::comparisons ... ok
+test compress::value::tests::literals ... ok
+test compress::value::tests::string_to_number ... ok
+test id_set::tests::membership ... ok
+test mangle::tests::names ... ok
+test compress::value::tests::unary_operators ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/fixtures.rs (target/debug/build/swc_next_ecma_minifier/6ce2b64ab4d5046f/out/fixtures-6ce2b64ab4d5046f)
+
+running 153 tests
+test blocks/disabled                           ... ok
+test blocks/directive                          ... ok
+test blocks/dangling-else                      ... ok
+test blocks/empty                              ... ok
+test blocks/bodies                             ... ok
+test blocks/lexical                            ... ok
+test blocks/labeled-function                   ... ok
+test blocks/nested                             ... ok
+test blocks/held                               ... ok
+test booleans/default-options                  ... ok
+test booleans/disabled                         ... ok
+test booleans/exponent                         ... ok
+test booleans/false                            ... ok
+test booleans/member                           ... ok
+test booleans/logical                          ... ok
+test booleans/module                           ... ok
+test booleans/script                           ... ok
+test booleans/unary                            ... ok
+test booleans/nested                           ... ok
+test comparisons/disabled                      ... ok
+test booleans/true                             ... ok
+test comparisons/equality                      ... ok
+test comparisons/typeofs                       ... ok
+test conditionals/dangling-else                ... ok
+test comparisons/nullish                       ... ok
+test conditionals/dangling-else-without-blocks ... ok
+test conditionals/disabled                     ... ok
+test conditionals/nested                       ... ok
+test conditionals/negation                     ... ok
+test conditionals/returns                      ... ok
+test conditionals/expressions                  ... ok
+test conditionals/swap-block                   ... ok
+test conditionals/statements                   ... ok
+test dead-code/conditionals                    ... ok
+test dead-code/directive                       ... ok
+test dead-code/disabled                        ... ok
+test dead-code/logical                         ... ok
+test dead-code/functions                       ... ok
+test dead-code/if                              ... ok
+test dead-code/loops                           ... ok
+test evaluate/arithmetic                       ... ok
+test dead-code/hoisting                        ... ok
+test dead-code/references                      ... ok
+test evaluate/booleans-disabled                ... ok
+test evaluate/comparisons                      ... ok
+test evaluate/directive                        ... ok
+test evaluate/disabled                         ... ok
+test evaluate/globals                          ... ok
+test evaluate/nested                           ... ok
+test evaluate/strings                          ... ok
+test evaluate/unknown                          ... ok
+test globals/constants                         ... ok
+test globals/delete                            ... ok
+test globals/disabled                          ... ok
+test globals/precedence                        ... ok
+test globals/hoisting                          ... ok
+test globals/shorthand                         ... ok
+test globals/shadowing                         ... ok
+test globals/writes                            ... ok
+test if-return/disabled                        ... ok
+test if-return/guards                          ... ok
+test if-return/join                            ... ok
+test join-vars/disabled                        ... ok
+test join-vars/declarations                    ... ok
+test if-return/tail                            ... ok
+test join-vars/module                          ... ok
+test mangle/disabled                           ... ok
+test mangle/arguments                          ... ok
+test mangle/frequency                          ... ok
+test mangle/expression-names                   ... ok
+test join-vars/for                             ... ok
+test mangle/proto                              ... ok
+test mangle/linked                             ... ok
+test mangle/scopes                             ... ok
+test mangle/script                             ... ok
+test negate-iife/basic                         ... ok
+test mangle/top-level                          ... ok
+test mangle/shorthand                          ... ok
+test preserve/compression-disabled             ... ok
+test preserve/module                           ... ok
+test preserve/property-names                   ... ok
+test negate-iife/disabled                      ... ok
+test preserve/script                           ... ok
+test preserve/strings                          ... ok
+test properties/disabled                       ... ok
+test properties/object                         ... ok
+test properties/member                         ... ok
+test reduce-vars/chain                         ... ok
+test reduce-vars/cost                          ... ok
+test reduce-vars/constants                     ... ok
+test reduce-vars/delete                        ... ok
+test reduce-vars/disabled                      ... ok
+test reduce-vars/hoisted                       ... ok
+test reduce-vars/proto                         ... ok
+test reduce-vars/order                         ... ok
+test reduce-vars/annex-b                       ... ok
+test reduce-vars/removed-writes                ... ok
+test reduce-vars/removed-writes-without-unused ... ok
+test reduce-vars/switch                        ... ok
+test reduce-vars/writes                        ... ok
+test semantic/compression-disabled             ... ok
+test semantic/combined                         ... ok
+test semantic/disabled                         ... ok
+test semantic/eval                             ... ok
+test semantic/strict-eval                      ... ok
+test semantic/eval-scopes                      ... ok
+test semantic/nested-eval                      ... ok
+test semantic/with                             ... ok
+test sequences/disabled                        ... ok
+test sequences/expressions                     ... ok
+test semantic/with-scopes                      ... ok
+test sequences/for                             ... ok
+test side-effects/conditionals                 ... ok
+test side-effects/disabled                     ... ok
+test sequences/statements                      ... ok
+test side-effects/for                          ... ok
+test side-effects/global-vars                  ... ok
+test side-effects/operators                    ... ok
+test side-effects/literals                     ... ok
+test side-effects/reference-position           ... ok
+test side-effects/parameters                   ... ok
+test side-effects/sequences                    ... ok
+test side-effects/references                   ... ok
+test side-effects/void                         ... ok
+test typeofs/closure-read                      ... ok
+test typeofs/closure-write                     ... ok
+test typeofs/comparisons                       ... ok
+test typeofs/constant-initializer              ... ok
+test typeofs/disabled                          ... ok
+test typeofs/html-dda                          ... ok
+test typeofs/hoisting                          ... ok
+test typeofs/import                            ... ok
+test typeofs/loop-binding                      ... ok
+test typeofs/redeclaration                     ... ok
+test typeofs/primitive                         ... ok
+test typeofs/reversed                          ... ok
+test typeofs/writes                            ... ok
+test typeofs/unsafe                            ... ok
+test side-effects/statements                   ... ok
+test unused/closures                           ... ok
+test unused/declarations                       ... ok
+test unused/directive                          ... ok
+test unused/disabled                           ... ok
+test unused/literals                           ... ok
+test unused/effects                            ... ok
+test unused/functions                          ... ok
+test unused/loops                              ... ok
+test unused/mixed                              ... ok
+test unused/pure-initializers                  ... ok
+test unused/redeclaration                      ... ok
+test unused/statement-position                 ... ok
+test unused/top-level                          ... ok
+test unused/cascade                            ... ok
+
+test result: ok. 153 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/harness.rs (target/debug/build/swc_next_ecma_minifier/f3168b73a339aebf/out/harness-f3168b73a339aebf)
+
+running 3 tests
+test fixture_discovery ... ok
+test fixture_validation ... ok
+test fixture_options ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/build/swc_next_ecma_parser/3f3ef8aefca70f86/out/swc_next_ecma_parser-3f3ef8aefca70f86)
+
+running 97 tests
+test lexer::scan_ident::tests::scan_ends_at_a_terminator ... ok
+test lexer::scan_ident::tests::scan_needs_the_full_scanner ... ok
+test lexer::scan_ident::tests::scan_classifies_every_byte ... ok
+test lexer::tests::initialization ... ok
+test lexer::tests::template ... ok
+test lexer::tests::trivia ... ok
+test number::tests::numeric_separators ... ok
+test parser::tests::ambient_function_recovery ... ok
+test parser::tests::ambient_variables ... ok
+test parser::tests::array_rest_recovery ... ok
+test parser::tests::assertion_assignment_targets ... ok
+test number::tests::parse_slow_radix_boundaries ... ok
+test parser::tests::await_using_context ... ok
+test parser::tests::async_primary ... ok
+test parser::tests::binding_identifier_recovery ... ok
+test parser::tests::class_fields ... ok
+test parser::tests::class_heritage ... ok
+test parser::tests::class_index_signature_separators ... ok
+test parser::tests::conditional_arrow_recovery ... ok
+test lexer::tests::keywords ... ok
+test parser::tests::const_enums ... ok
+test parser::tests::cover_initialized_names ... ok
+test parser::tests::cover_trailing_commas ... ok
+test parser::tests::decorated_class_expression ... ok
+test parser::tests::decorator_instantiations ... ok
+test parser::tests::default_export_declarations ... ok
+test parser::tests::contextual_labels ... ok
+test parser::tests::definite_assignment_recovery ... ok
+test parser::tests::disallow_unerasable_assertions ... ok
+test parser::tests::dynamic_import ... ok
+test parser::tests::comments ... ok
+test parser::tests::enum_member_names ... ok
+test parser::tests::estimate_capacity ... ok
+test parser::tests::error_recovery ... ok
+test parser::tests::exponentiation_recovery ... ok
+test parser::tests::expression_boundaries ... ok
+test parser::tests::expression_fragment ... ok
+test parser::tests::formal_parameters ... ok
+test parser::tests::fragment_context ... ok
+test parser::tests::function_head_contexts ... ok
+test parser::tests::function_type_lookahead ... ok
+test parser::tests::generic_arrow_in_modifier ... ok
+test parser::tests::exponentiation_assertions ... ok
+test parser::tests::generic_postfix ... ok
+test parser::tests::global_augmentations ... ok
+test parser::tests::html_comments ... ok
+test parser::tests::import_assertions ... ok
+test parser::tests::import_types ... ok
+test parser::tests::in_grammar_context ... ok
+test parser::tests::infer_constraints ... ok
+test parser::tests::jsx_attributes ... ok
+test parser::tests::hashbang_length ... ok
+test parser::tests::jsx_primary_expressions ... ok
+test parser::tests::jsx_text ... ok
+test parser::tests::module_attributes ... ok
+test parser::tests::intrinsic_type_recovery ... ok
+test parser::tests::meta_property_contexts ... ok
+test parser::tests::module_names ... ok
+test parser::tests::module_export_names ... ok
+test parser::tests::module_bodies ... ok
+test parser::tests::namespace_await_using ... ok
+test parser::tests::new_expression ... ok
+test parser::tests::non_null_continuations ... ok
+test parser::tests::named_declarations ... ok
+test parser::tests::numeric_literals ... ok
+test parser::tests::parenthesized_optional_chain ... ok
+test parser::tests::predicate_parameter_names ... ok
+test parser::tests::primary_types ... ok
+test parser::tests::private_name_early_errors ... ok
+test parser::tests::parenthesized_bindings ... ok
+test parser::tests::single_statement_function_expressions ... ok
+test parser::tests::super_recovery ... ok
+test parser::tests::shorthand_identifier_recovery ... ok
+test parser::tests::syntax_errors ... ok
+test parser::tests::template_raw_values ... ok
+test parser::tests::token_lookahead ... ok
+test parser::tests::try_recovery ... ok
+test parser::tests::template_types ... ok
+test parser::tests::tsx_expressions ... ok
+test parser::tests::type_assertion_continuations ... ok
+test parser::tests::type_argument_speculation ... ok
+test parser::tests::type_binding_contexts ... ok
+test parser::tests::type_body_tokens ... ok
+test parser::tests::type_entry_recovery ... ok
+test parser::tests::type_parameter_modifiers ... ok
+test parser::tests::type_queries ... ok
+test parser::tests::typescript_identifier_recovery ... ok
+test parser::tests::typed_arrow_context ... ok
+test parser::tests::unambiguous_commonjs_expression_fragments ... ok
+test parser::tests::unambiguous_lexical_recovery ... ok
+test parser::tests::unambiguous_commonjs ... ok
+test parser::tests::unambiguous_module_detection ... ok
+test parser::tests::unambiguous_recovery ... ok
+test token_reader::tests::read_skips_hashbang ... ok
+test parser::tests::unambiguous ... ok
+test parser::tests::using_binding_keywords ... ok
+test lexer::scan_ident::tests::scan_identifier_boundaries_and_keywords ... ok
+
+test result: ok. 97 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/stress.rs (target/debug/build/swc_next_ecma_parser/9c453a29822cc4bd/out/stress-9c453a29822cc4bd)
+
+running 3 tests
+test binding_pattern_lookahead ... ok
+test assignment_targets ... ok
+test type_argument_speculation ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.06s
+
+     Running unittests src/lib.rs (target/debug/build/swc_next_ecma_semantic/8d86757b37e2f8a7/out/swc_next_ecma_semantic-8d86757b37e2f8a7)
+
+running 3 tests
+test builder::regex::tests::acorn_acceptance ... ok
+test builder::regex::tests::acorn_errors ... ok
+test builder::regex::tests::named_captures ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/check_syntax.rs (target/debug/build/swc_next_ecma_semantic/6e342e9b3f4d010a/out/check_syntax-6e342e9b3f4d010a)
+
+running 28 tests
+test abstract_method_syntax_check ... ok
+test class_definition_super_private_fields ... ok
+test class_definition_super_calls ... ok
+test augmentation_contexts ... ok
+test class_function_conflicts ... ok
+test class_member_name_syntax_check ... ok
+test default_export ... ok
+test contextual_expression_recovery ... ok
+test computed_parameter_keys ... ok
+test function_declarations_arrow_body ... ok
+test function_declarations_annex_b ... ok
+test function_declarations_catch ... ok
+test function_declarations_block ... ok
+test function_declarations_function_body ... ok
+test function_declarations_namespace ... ok
+test global_augmentation ... ok
+test function_declarations_program ... ok
+test function_declarations_static_block ... ok
+test global_augmentation_recovery ... ok
+test hoisting_variables ... ok
+test function_declarations_switch ... ok
+test namespace_context ... ok
+test namespace_lexical_visibility ... ok
+test parser_recovery ... ok
+test regular_expression_diagnostics ... ok
+test namespace_export_aliases ... ok
+test using_declarations ... ok
+test namespace_export_declaration_spaces ... ok
+
+test result: ok. 28 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/semantic.rs (target/debug/build/swc_next_ecma_semantic/b47c65a3a8e4ac52/out/semantic-b47c65a3a8e4ac52)
+
+running 3 tests
+test stress::deeply_nested_namespace_exports ... ok
+test semantic ... ok
+test stress::long_import_alias_chains ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.75s
+
+     Running tests/symbol_link.rs (target/debug/build/swc_next_ecma_semantic/ab6b6cbb3a4c63e2/out/symbol_link-ab6b6cbb3a4c63e2)
+
+running 3 tests
+test parameter_linked_symbols ... ok
+test catch_linked_symbols ... ok
+test annex_b_linked_symbols ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/debug/build/swc_next_simd/ae60bd1fbc334098/out/swc_next_simd-ae60bd1fbc334098)
+
+running 3 tests
+test scalar::tests::lane_boundaries ... ok
+test scalar::tests::masks ... ok
+test scalar::tests::lane_operations ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
+
+     Running tests/simd.rs (target/debug/build/swc_next_simd/d6967c142d02d782/out/simd-d6967c142d02d782)
+
+running 10 tests
+test from_slice_too_short - should panic ... ok
+test byte_shifts_and_swizzles ... ok
+test invalid_mask - should panic ... ok
+test mask_operations ... ok
+test ascii_byte_sets ... ok
+test roundtrip_int_conversion ... ok
+test vector_conversions ... ok
+test unsigned_byte_operations ... ok
+test mask_reductions ... ok
+test byte_searches ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running unittests src/lib.rs (target/debug/build/swc_next_type_strip/98ce5278e2bcc181/out/swc_next_type_strip-98ce5278e2bcc181)
+
+running 13 tests
+test edit::tests::blank_preserves_ascii_whitespace_in_vector_chunks ... ok
+test edit::tests::blank_preserves_ascii_whitespace_in_word_tail ... ok
+test edit::tests::blank_preserves_ecmascript_whitespace_and_line_terminators ... ok
+test edit::tests::blank_replaces_code_with_spaces ... ok
+test edit::tests::no_edits_returns_borrowed_source ... ok
+test edit::tests::blank_preserves_utf16_width_for_bmp_and_astral_code_points ... ok
+test edit::tests::overlapping_blanks_are_merged ... ok
+test edit::tests::substitution_preserves_utf16_width ... ok
+test edit::tests::substitution_wins_over_overlapping_blanks ... ok
+test token_cursor::tests::at_or_after_reports_line_terminators ... ok
+test token_cursor::tests::find_forward_skips_trivia ... ok
+test token_cursor::tests::find_forward_reads_whole_tokens ... ok
+test token_cursor::tests::find_forward_respects_end ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/strip/main.rs (target/debug/build/swc_next_type_strip/3497a8ad53ac2c48/out/strip-3497a8ad53ac2c48)
+
+running 48 tests
+test annotations::arrow_annotations ... ok
+test annotations::binding_annotations ... ok
+test asi::class_member_boundaries ... ok
+test annotations::function_annotations ... ok
+test annotations::member_annotations ... ok
+test asi::expression_continuations ... ok
+test asi::statement_bodies ... ok
+test asi::directive_prologues ... ok
+test bindings::definite_assignments ... ok
+test asi::statement_boundaries ... ok
+test bindings::this_parameters ... ok
+test classes::decorators ... ok
+test classes::heritage ... ok
+test bindings::optional_bindings ... ok
+test classes::member_declarations ... ok
+test classes::member_markers ... ok
+test classes::member_boundaries ... ok
+test classes::modifiers ... ok
+test classes::parameter_properties ... ok
+test comments ... ok
+test declarations::ambient_declarations ... ok
+test declarations::overloads ... ok
+test declarations::type_declarations ... ok
+test diagnostics::enums ... ok
+test diagnostics::unsupported_syntax_kinds ... ok
+test declarations::namespaces ... ok
+test diagnostics::module_syntax ... ok
+test expressions::assignment_targets ... ok
+test expressions::chain_children ... ok
+test expressions::jsx ... ok
+test diagnostics::namespaces ... ok
+test expressions::assertions ... ok
+test expressions::literals ... ok
+test expressions::type_arguments ... ok
+test generics::arrow_boundaries ... ok
+test generics::type_arguments ... ok
+test generics::type_parameters ... ok
+test language ... ok
+test modules::exports ... ok
+test modules::imports ... ok
+test parentheses ... ok
+test parser_error_returns_borrowed_code ... ok
+test parser_error_stops_processing ... ok
+test stripped_source_returns_owned_code ... ok
+test unchanged_source_returns_borrowed_code ... ok
+test unsupported_lang_variants ... ok
+test expressions::expression_chains ... ok
+test expressions::type_expression_chains ... ok
+
+test result: ok. 48 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.85s
+
+   Doc-tests swc_next_allocator
+
+running 86 tests
+test crates/swc_allocator/src/boxed.rs - boxed (line 14) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed (line 25) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed (line 36) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed (line 68) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed (line 88) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::Box<'a,T>::from_raw (line 228) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::Box<'a,T>::from_raw (line 238) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::Box<'a,T>::into_inner (line 194) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::Box<'a,T>::into_raw (line 277) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::Box<'a,T>::into_raw (line 287) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::Box<'a,T>::leak (line 325) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::Box<'a,T>::leak (line 336) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::Box<'a,T>::new_in (line 169) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::Box<'a,dynAny+Send>::downcast (line 523) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::Box<'a,dynAny>::downcast (line 492) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::_doctest_only (line 571) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::_doctest_only (line 583) ... ignored
+test crates/swc_allocator/src/boxed.rs - boxed::_doctest_only (line 591) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec (line 30) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec (line 39) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec (line 54) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec (line 66) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec (line 78) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec (line 293) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec (line 321) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec (line 335) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec (line 350) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec (line 372) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec (line 384) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec (line 401) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::append (line 1631) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::as_mut_ptr (line 1115) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::as_mut_slice (line 1049) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::as_ptr (line 1076) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::as_slice (line 1029) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::bump (line 727) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::capacity (line 748) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::clear (line 1743) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::dedup (line 2298) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::dedup_by (line 1476) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::dedup_by_key (line 1445) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::drain (line 1676) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::drain_filter (line 1404) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::extend_from_slice (line 2023) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::extend_from_slice_copy (line 2115) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::extend_from_slice_copy (line 2125) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::extend_from_slices_copy (line 2162) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::extend_from_slices_copy (line 2172) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::from_iter_in (line 619) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::from_raw_parts_in (line 665) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::insert (line 1271) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::into_bump_slice (line 905) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::into_bump_slice_mut (line 926) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::into_iter (line 2400) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::is_empty (line 1781) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::len (line 1764) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::new_in (line 560) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::pop (line 1579) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::pop_if (line 1606) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::push (line 1533) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::remove (line 1316) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::reserve (line 787) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::reserve_exact (line 814) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::resize (line 1882) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::retain (line 1354) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::retain_mut (line 1378) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::set_len (line 1163) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::set_len (line 1182) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::set_len (line 1199) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::shrink_to_fit (line 884) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::split_off (line 1809) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::swap_remove (line 1236) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::truncate (line 961) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::truncate (line 974) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::truncate (line 987) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::try_reserve (line 838) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::try_reserve_exact (line 865) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::with_capacity_in (line 589) ... ignored
+test crates/swc_allocator/src/vec/arena_index_vec.rs - vec::arena_index_vec::ArenaIndexVec (line 22) ... ok
+test crates/swc_allocator/src/vec/mod.rs - vec::IntoIter<'bump,T>::as_mut_slice (line 2738) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::IntoIter<'bump,T>::as_slice (line 2713) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::vec (line 236) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::vec (line 246) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::ArenaVec<'bump,T>::splice (line 2489) ... ok
+test crates/swc_allocator/src/vec/mod.rs - vec::Drain (line 2845) ... ok
+test crates/swc_allocator/src/vec/mod.rs - vec::IntoIter (line 2669) ... ok
+
+test result: ok. 4 passed; 0 failed; 82 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 11 tests
+test crates/swc_allocator/src/hash_map.rs - hash_map::HashMap (line 70) - compile fail ... ok
+test crates/swc_allocator/src/hash_set.rs - hash_set::HashSet (line 52) - compile fail ... ok
+test crates/swc_allocator/src/hash_set.rs - hash_set::HashSet (line 66) - compile fail ... ok
+test crates/swc_allocator/src/hash_map.rs - hash_map::HashMap (line 56) - compile fail ... ok
+test crates/swc_allocator/src/lib.rs - Allocator (line 155) - compile fail ... ok
+test crates/swc_allocator/src/vec/mod.rs - vec::IntoIter (line 2684) - compile fail ... ok
+test crates/swc_allocator/src/vec/mod.rs - vec::Drain (line 2860) - compile fail ... ok
+test crates/swc_allocator/src/vec/raw_vec.rs - vec::raw_vec::RawVec<'a,T>::reserve (line 344) ... ignored
+test crates/swc_allocator/src/vec/mod.rs - vec::Splice (line 2955) - compile fail ... ok
+test crates/swc_allocator/src/vec/mod.rs - vec::Splice (line 2969) - compile fail ... ok
+test crates/swc_allocator/src/vec/mod.rs - vec::Splice (line 2983) - compile fail ... ok
+
+test result: ok. 10 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+all doctests ran in 0.35s; merged doctests compilation took 0.25s
+   Doc-tests swc_next_ecma_ast
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests swc_next_ecma_minifier
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests swc_next_ecma_parser
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests swc_next_ecma_semantic
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests swc_next_simd
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests swc_next_type_strip
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

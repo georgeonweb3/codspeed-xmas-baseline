@@ -1,0 +1,56 @@
+    Finished `bench` profile [optimized + debuginfo] target(s) in 0.20s
+     Running benches/visit.rs (target/release/build/benchmark/f954c6acb3efd4df/out/visit-f954c6acb3efd4df)
+Gnuplot not found, using plotters backend
+Benchmarking typescript/visit/new/x86_64
+Benchmarking typescript/visit/new/x86_64: Warming up for 1.0000 s
+Benchmarking typescript/visit/new/x86_64: Collecting 20 samples in estimated 5.1853 s (840 iterations)
+Benchmarking typescript/visit/new/x86_64: Analyzing
+typescript/visit/new/x86_64
+                        time:   [6.7135 ms 6.9609 ms 7.2732 ms]
+Found 1 outliers among 20 measurements (5.00%)
+  1 (5.00%) high mild
+
+Benchmarking typescript/visit_mut/new/x86_64
+Benchmarking typescript/visit_mut/new/x86_64: Warming up for 1.0000 s
+Benchmarking typescript/visit_mut/new/x86_64: Collecting 20 samples in estimated 5.8043 s (840 iterations)
+Benchmarking typescript/visit_mut/new/x86_64: Analyzing
+typescript/visit_mut/new/x86_64
+                        time:   [6.8492 ms 6.9109 ms 6.9972 ms]
+
+Benchmarking typescript/traverse/new/x86_64
+Benchmarking typescript/traverse/new/x86_64: Warming up for 1.0000 s
+Benchmarking typescript/traverse/new/x86_64: Collecting 20 samples in estimated 5.7795 s (840 iterations)
+Benchmarking typescript/traverse/new/x86_64: Analyzing
+typescript/traverse/new/x86_64
+                        time:   [7.0949 ms 7.1387 ms 7.1775 ms]
+Found 3 outliers among 20 measurements (15.00%)
+  1 (5.00%) low severe
+  2 (10.00%) low mild
+
+Benchmarking cal.com.tsx/visit/new/x86_64
+Benchmarking cal.com.tsx/visit/new/x86_64: Warming up for 1.0000 s
+Benchmarking cal.com.tsx/visit/new/x86_64: Collecting 20 samples in estimated 5.0259 s (6300 iterations)
+Benchmarking cal.com.tsx/visit/new/x86_64: Analyzing
+cal.com.tsx/visit/new/x86_64
+                        time:   [795.91 µs 796.39 µs 797.21 µs]
+Found 1 outliers among 20 measurements (5.00%)
+  1 (5.00%) high mild
+
+Benchmarking cal.com.tsx/visit_mut/new/x86_64
+Benchmarking cal.com.tsx/visit_mut/new/x86_64: Warming up for 1.0000 s
+Benchmarking cal.com.tsx/visit_mut/new/x86_64: Collecting 20 samples in estimated 5.0342 s (6930 iterations)
+Benchmarking cal.com.tsx/visit_mut/new/x86_64: Analyzing
+cal.com.tsx/visit_mut/new/x86_64
+                        time:   [724.38 µs 725.20 µs 726.10 µs]
+Found 1 outliers among 20 measurements (5.00%)
+  1 (5.00%) high mild
+
+Benchmarking cal.com.tsx/traverse/new/x86_64
+Benchmarking cal.com.tsx/traverse/new/x86_64: Warming up for 1.0000 s
+Benchmarking cal.com.tsx/traverse/new/x86_64: Collecting 20 samples in estimated 5.0253 s (6300 iterations)
+Benchmarking cal.com.tsx/traverse/new/x86_64: Analyzing
+cal.com.tsx/traverse/new/x86_64
+                        time:   [795.80 µs 796.34 µs 796.92 µs]
+Found 1 outliers among 20 measurements (5.00%)
+  1 (5.00%) high mild
+
