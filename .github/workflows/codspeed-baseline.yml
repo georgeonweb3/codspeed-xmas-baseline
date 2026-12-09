@@ -1,0 +1,93 @@
+name: codspeed-baseline
+on:
+  push:
+    branches: [codspeed-baseline]
+    paths: [".github/workflows/codspeed-baseline.yml"]
+permissions:
+  contents: write
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout host repo (for results push)
+        uses: actions/checkout@v4
+        with:
+          path: host
+      - name: Checkout swc-next frozen commit
+        uses: actions/checkout@v4
+        with:
+          repository: swc-project/swc-next
+          ref: 932da7996e55b2067561c7a8964bf1ddeb8d1f2a
+          path: swc-next
+      - name: Add issue1335 repro example
+        run: |
+          mkdir -p swc-next/tasks/benchmark/examples
+          cat > swc-next/tasks/benchmark/examples/issue1335.rs << 'RS'
+          // Local-only #1335 reproduction timing.
+          use std::time::Instant;
+          use swc_next_allocator::Allocator;
+          use swc_next_ecma_ast::Lang;
+          use swc_next_ecma_parser::{NoTokenParserConfig, Options, Parser};
+          fn nested(n: usize) -> String {
+              let mut inner = String::from("T");
+              for _ in 0..n { inner = format!("([A<{inner}>])"); }
+              format!("type A = {inner};")
+          }
+          fn main() {
+              for n in [4usize, 8, 12, 16, 20, 24] {
+                  let src = nested(n);
+                  let allocator = Allocator::new();
+                  let start = Instant::now();
+                  let result = Parser::init(&allocator, &src, Options { lang: Lang::Ts, ..Options::default() }, NoTokenParserConfig).parse();
+                  let elapsed = start.elapsed();
+                  println!("n={n} bytes={} time_ms={:.3} diagnostics={}", src.len(), elapsed.as_secs_f64() * 1000.0, result.diagnostics.len());
+              }
+          }
+          RS
+      - name: Rust toolchain (pinned by rust-toolchain.toml)
+        run: |
+          cd swc-next
+          rustup show
+          cargo --version; rustc --version; nproc; free -m | head -2
+      - name: Fetch crates
+        run: cd swc-next && cargo fetch --locked
+      - name: Export missing crates as base64 chunks
+        run: |
+          mkdir -p host/codspeed-crates
+          CACHE=$(ls -d ~/.cargo/registry/cache/index.crates.io-* | head -1)
+          echo "cache: $CACHE"
+          cd "$CACHE"
+          tar -cf /tmp/crates.tar chrono-0.4.45.crate chumsky-0.14.2.crate ciborium-0.2.2.crate ciborium-io-0.2.2.crate ciborium-ll-0.2.2.crate tracing-core-0.1.36.crate tracing-log-0.2.0.crate tracy-client-sys-0.25.0.crate unicase-2.10.0.crate unicode-id-start-1.5.0.crate unicode-linebreak-0.1.5.crate unicode-properties-0.1.5.crate unicode-width-0.2.3.crate unicode-xid-0.2.6.crate unty-next-0.1.2.crate url-2.5.7.crate utf8_iter-1.0.4.crate uuid-1.24.0.crate valuable-0.1.1.crate vsimd-0.8.0.crate walkdir-2.5.0.crate wasip2-1.0.3+wasi-0.2.9.crate wasip3-0.4.0+wasi-0.3.0-rc-2026-01-06.crate wasm-bindgen-0.2.105.crate wasm-bindgen-macro-0.2.105.crate wasm-bindgen-macro-support-0.2.105.crate wasm-bindgen-shared-0.2.105.crate wasm-encoder-0.244.0.crate wasm-metadata-0.244.0.crate wasmparser-0.244.0.crate wasmparser-0.263.0.crate web-sys-0.3.82.crate winapi-util-0.1.11.crate windows-result-0.4.1.crate windows-sys-0.61.2.crate windows-targets-0.52.6.crate windows_aarch64_gnullvm-0.52.6.crate windows_aarch64_msvc-0.52.6.crate windows_i686_gnu-0.52.6.crate windows_i686_gnullvm-0.52.6.crate windows_i686_msvc-0.52.6.crate windows_x86_64_gnu-0.52.6.crate windows_x86_64_gnullvm-0.52.6.crate windows_x86_64_msvc-0.52.6.crate wit-bindgen-0.51.0.crate wit-bindgen-0.57.1.crate wit-bindgen-core-0.51.0.crate wit-bindgen-rust-0.51.0.crate wit-bindgen-rust-macro-0.51.0.crate wit-component-0.244.0.crate wit-parser-0.244.0.crate writeable-0.6.2.crate wyz-0.5.1.crate yoke-0.8.1.crate yoke-derive-0.8.1.crate zerocopy-0.8.27.crate zerocopy-derive-0.8.27.crate zerofrom-0.1.6.crate zerofrom-derive-0.1.6.crate zerotrie-0.2.3.crate zerovec-0.11.5.crate zerovec-derive-0.11.2.crate zmij_ecma-1.0.23.crate
+          sha256sum /tmp/crates.tar | tee "$GITHUB_WORKSPACE/host/codspeed-crates/crates.tar.sha256"
+          split -b 675000 -d -a 3 /tmp/crates.tar /tmp/chunk-
+          for f in /tmp/chunk-*; do base64 -w 76 "$f" > "$GITHUB_WORKSPACE/host/codspeed-crates/$(basename $f).b64"; done
+          ls -la "$GITHUB_WORKSPACE/host/codspeed-crates/" | head -n 30
+      - name: Build benches
+        run: |
+          cd swc-next
+          cargo bench --no-run -p benchmark --locked --bench parser --bench visit --bench semantic --bench type_strip --bench minifier 2>&1 | tee ../bench-build.log
+      - name: Run benches
+        run: |
+          cd swc-next
+          for b in parser visit semantic type_strip minifier; do
+            echo "=== $b ==="
+            cargo bench -p benchmark --locked --offline --bench "$b" -- --sample-size 20 --warm-up-time 1 --measurement-time 5 --save-baseline baseline-dec9 2>&1 | tee "../bench-$b.log"
+          done
+      - name: Issue1335 repro
+        run: cd swc-next && cargo run --release -p benchmark --locked --offline --example issue1335 2>&1 | tee ../issue1335.log
+      - name: Scoped tests
+        run: |
+          cd swc-next
+          cargo test --locked -p swc_next_ecma_parser -p swc_next_ecma_semantic -p swc_next_ecma_minifier -p swc_next_type_strip -p swc_next_ecma_ast -p swc_next_allocator -p swc_next_simd 2>&1 | tee ../baseline-tests.log
+      - name: Commit results back
+        if: always()
+        run: |
+          mkdir -p host/codspeed-results
+          cp -f bench-build.log bench-*.log issue1335.log baseline-tests.log host/codspeed-results/ 2>/dev/null || true
+          cd host
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add codspeed-results codspeed-crates
+          git commit -m "codspeed baseline results $(date -u +%FT%TZ)" || echo "nothing to commit"
+          git push origin HEAD:codspeed-baseline
